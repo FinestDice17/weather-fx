@@ -1,6 +1,15 @@
 # Weather FX
 
-![Weather FX preview: rain and snow effects (illustration)](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/preview.svg)
+| | | |
+|:---:|:---:|:---:|
+| ![Rain](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/rain.jpg) | ![Pouring](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/pouring.jpg) | ![Snow](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/snow.jpg) |
+| **Rain** | **Pouring** | **Snow** |
+| ![Sleet](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/sleet.jpg) | ![Hail](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/hail.jpg) | ![Storm](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/storm.jpg) |
+| **Sleet** | **Hail** | **Storm** |
+| ![Fog](https://raw.githubusercontent.com/FinestDice17/weather-fx/main/images/fog.jpg) | | |
+| **Fog** | | |
+
+*Screenshots are rendered from the real effect code on a sample dashboard.*
 
 A short weather effect over your Home Assistant dashboards, played when you open Home Assistant and based on your real weather entity.
 
